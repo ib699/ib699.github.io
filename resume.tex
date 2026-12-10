@@ -1,0 +1,85 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdfauthor={Ibrahim Sedighi},pdftitle={Ibrahim Sedighi's CV}]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+\setlist[itemize]{leftmargin=18pt,label=\textbullet,topsep=3pt,itemsep=3pt,parsep=0pt}
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{15pt}%
+  {\large\bfseries #1}\par\nobreak
+  \vspace{2pt}\hrule\vspace{6pt}%
+}
+\newcommand{\cventry}[2]{\noindent #1\hfill #2\par}
+\newcommand{\cvskill}[2]{\textbf{#1:} #2\par\vspace{5.5pt}}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{28}{32}\selectfont Ibrahim Sedighi\par}
+  \vspace{6pt}
+  \href{mailto:isedighi06@gmail.com}{isedighi06@gmail.com}
+  \,\textbar\,
+  \href{tel:+98-901-579-64-20}{0901 579 64 20}
+  \,\textbar\,
+  \href{https://ib699.github.io}{ib699.github.io}
+  \,\textbar\,
+  \href{https://github.com/ib699}{github.com/ib699}
+\end{center}
+
+\cvsection{Education}
+\cventry{\href{https://aut.ac.ir}{\textbf{AmirKabir University of Technology}}, BS in Computer Engineering}
+  {Sept 2020 -- Oct 2025}
+
+\cvsection{Experience}
+\cventry{\textbf{Software Engineer}, \href{https://www.hsbco.ir}{Hooshmand Sazan Bita} -- Karaj, Iran}
+  {July 2022 -- May 2024}
+\begin{itemize}
+  \item Architected and developed a scalable Access Control system using Java Spring Boot and React, leveraging a microservices approach to support application growth.
+  \item Implemented a fine-grained Role-Based Access Control (RBAC) system to securely manage user permissions and application privileges.
+  \item Engineered a custom embedded device with an STM32 microcontroller, integrating Weigand, RS485, and LCD interfaces while enabling communication via HTTP/Sockets.
+  \item Developed an Analytics Service from the ground up to generate automated reports and data charts, delivering critical business intelligence.
+  \item Established full-stack infrastructure: deployed services on HPE ProLiant servers (Windows/Linux) and configured secure networking with MikroTik \& Cisco equipment.
+  \item Integrated diverse biometric and card readers into the software platform, expanding system functionality and compatibility.
+\end{itemize}
+
+\smallskip
+\cventry{\textbf{Software Engineer}, \href{https://meshkotco.com}{Meshkot} -- Tehran, Iran}
+  {July 2024 -- Present}
+\begin{itemize}
+  \item Developed JCVM and JCRE components and integrated GlobalPlatform for telecom smart cards.
+  \item Architected and secured the corporate network and server infrastructure (HPE ProLiant, Cisco, MikroTik), virtualized with Proxmox, and enforced ISO 27001 security standards.
+  \item Implemented and managed core DevOps tools including pfSense, Zabbix, and Proxmox Backup Server for security, monitoring, and backup.
+  \item Established a self-hosted development toolchain (GitLab, Jira, Confluence) to enhance team collaboration and productivity.
+  \item Engineered a full Identity and Access Management (IAM) service in Golang, implementing custom RBAC, ABAC, and a Policy Engine for granular security.
+  \item Developed a secure Key Management Service (KMS) to serve as a centralized vault for all user and device credentials.
+  \item Built an IoT device management platform utilizing the LwM2M protocol for efficient device communication and control.
+  \item Architected and developed Java Card applets for telecom-grade SIM cards, ensuring strict compliance with ETSI and 3GPP standards to enable secure mobile telecommunications.
+\end{itemize}
+
+\cvsection{Projects}
+\cventry{\textbf{Windows Manager Configuration \& Customization}}
+  {\href{https://github.com/ib699/dotfiles}{github.com/ib699/dotfiles}}
+\begin{itemize}
+  \item Configuration and Customization of Tiling Window Managers (Qtile, DWM, Hyprland, i3) for my daily Linux environment.
+  \item Tools Used: Shell, Python, C
+\end{itemize}
+
+\newpage
+\cvsection{Technical Skills}
+\cvskill{Telecom}{Java Card Virtual Machine (JCVM), Java Card Runtime Environment (JCRE), GlobalPlatform}
+\cvskill{Languages}{Shell, C, Embedded-C, Golang, Java, Rust, Git, SQL, NoSQL}
+\cvskill{Linux Systems}{Arch, Debian, Nix, Rocky, Fedora, Ubuntu, Kali, Blackarch, Parrot}
+\cvskill{Network Management}{Mikrotik, Cisco, FiberHome S4800 Switch}
+\cvskill{Server Management}{HPE ProLiant Gen10, Gen9, Gen8, Gen7}
+\cvskill{Virtualization}{Proxmox, Qemu/KVM, Docker, VMWARE ESX1}
+\cvskill{DevOps}{Kubernetes, OpenStack, Hadoop, Spark}
+\cvskill{Technologies}{Bash, Zsh, Spring Boot, Openmp, Cuda, Stm32, Flask, Django, FastApi, REST, Java Card API, ETSI \& 3GPP Standards}
+
+\end{document}
